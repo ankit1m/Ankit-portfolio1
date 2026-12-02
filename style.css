@@ -2,11 +2,11 @@
     margin: 0;
     padding: 0;
 }
-
+    body{background-color: rgb(23, 35, 65);
 #intro {
     width: 98.1%;
     height: 470px;
-    background-color: rgb(23, 35, 65);
+    
     padding: 10.5px;
     position: relative;
 }
