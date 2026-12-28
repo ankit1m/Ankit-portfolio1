@@ -263,22 +263,24 @@ li::marker {
     transform: scale(1.05);
 }
 
-@media(max-width:747px) {
-
+@media(max-width:780px) {
+body{
+    margin-bottom:20px;
+}
     #intro {
         width: 98.1%;
-        height: 780px;
+        height: auto;
         background-color: rgb(23, 35, 65);
         padding: 10.5px;
         position: relative;
+        margin-bottom:15px;
     }
 
     #port {
         font-size: 25px;
         color: rgb(231, 157, 9);
         font-family: Arial, Helvetica, sans-serif;
-        margin: 10px;
-        margin-left: 30%;
+        text-align:center;
         position: relative;
 
     }
@@ -316,10 +318,10 @@ li::marker {
     }
 
     #e {
-        width: 77px;
+        width: 25%;
         height: 25px;
         margin-left: 38%;
-        margin-top: 74%;
+        margin-top: 78%;
         position: absolute;
         color: rgb(252, 109, 7);
         font-size: 20px;
@@ -333,8 +335,8 @@ li::marker {
         aspect-ratio: 1/1;
         border-radius: 200px;
         align-items: center;
-        margin-left: 19%;
-        margin-top: 60px;
+        margin-left: 18%;
+        margin-top: 15%;
         overflow: hidden;
         position: absolute;
         transform: perspective(1000PX) rotatex(20deg) rotateY(-10deg);
@@ -344,35 +346,39 @@ li::marker {
 
     #content {
         width: 80%;
-        height: 400px;
+        height: auto;
         border: 0.2px solid rgb(11, 190, 240);
         border-radius: 20px;
         position: absolute;
         margin-top: 86%;
-        margin-left: 20px;
+        margin-left: 10px;
         text-align: center;
         color: #ffffff;
         visibility: visible;
+         padding-bottom: 20px;
+        padding: 5px;
     }
 
     #skil {
 
         width: 80%;
-        height: 350px;
+        height: auto;
         border: 0.2px solid rgb(11, 190, 240);
         border-radius: 20px;
         position: absolute;
         margin-top: 86%;
-        margin-left: 20px;
+        margin-left: 10px;
         text-align: center;
         color: #ffffff;
         visibility: hidden;
+         padding-bottom: 20px;
+        padding: 5px;
     }
 
 
     #pro {
         width: 80%;
-        height: 350px;
+        height: auto;
         border: 0.2px solid rgb(11, 190, 240);
         border-radius: 20px;
         position: absolute;
@@ -381,19 +387,23 @@ li::marker {
         text-align: center;
         color: #ffffff;
         visibility: hidden;
+   padding-bottom: 20px;
+        padding: 5px;
     }
 
     #co {
         width: 80%;
-        height: 320px;
+        height: auto;
         border: 0.2px solid rgb(11, 190, 240);
         border-radius: 20px;
         position: absolute;
         margin-top: 86%;
-        margin-left: 20px;
+        margin-left: 10px;
         text-align: center;
         color: #ffffff;
         visibility: hidden;
+         padding-bottom: 20px;
+        padding: 5px;
     }
 
     #pr {
