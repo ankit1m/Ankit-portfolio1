@@ -267,10 +267,7 @@ li::marker {
 
 @media(max-width:780px) {
 
-     html,
-    body {
-         overflow-x: hidden;
-    }
+      
  
     #intro {
         width: 98%;
