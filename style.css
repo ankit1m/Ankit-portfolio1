@@ -3,10 +3,7 @@
     padding: 0;
 }
  html,
-    body {
-        max-width: 100%;
-        overflow-x: hidden;
-    }
+    
     body{
         background-color: rgb(23, 35, 65)
     };
@@ -272,8 +269,7 @@ li::marker {
 
      html,
     body {
-        max-width: 100%;
-        overflow-x: hidden;
+         overflow-x: hidden;
     }
  
     #intro {
