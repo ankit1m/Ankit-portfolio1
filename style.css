@@ -264,9 +264,7 @@ li::marker {
 }
 
 @media(max-width:780px) {
-body{
-    margin-bottom:20px;
-}
+ 
     #intro {
         width: 98.1%;
         height: auto;
@@ -320,8 +318,8 @@ body{
     #e {
         width: 25%;
         height: 25px;
-        margin-left: 38%;
-        margin-top: 78%;
+        margin-left: 36%;
+        margin-top: 76%;
         position: absolute;
         color: rgb(252, 109, 7);
         font-size: 20px;
@@ -351,12 +349,16 @@ body{
         border-radius: 20px;
         position: absolute;
         margin-top: 86%;
-        margin-left: 10px;
+        margin-left: 20px;
         text-align: center;
         color: #ffffff;
         visibility: visible;
-         padding-bottom: 20px;
-        padding: 5px;
+         padding-bottom:25px;
+        padding-left: 5px;
+                padding-right: 5px;
+        margin-bottom:20px;
+
+        
     }
 
     #skil {
@@ -367,12 +369,15 @@ body{
         border-radius: 20px;
         position: absolute;
         margin-top: 86%;
-        margin-left: 10px;
+        margin-left: 20px;
         text-align: center;
         color: #ffffff;
         visibility: hidden;
-         padding-bottom: 20px;
-        padding: 5px;
+         padding-bottom:25px;
+        padding-left: 5px;
+                padding-right: 5px;
+                margin-bottom:20px;
+
     }
 
 
@@ -387,8 +392,11 @@ body{
         text-align: center;
         color: #ffffff;
         visibility: hidden;
-   padding-bottom: 20px;
-        padding: 5px;
+ padding-bottom:25px;
+        padding-left: 5px;
+                padding-right: 5px;
+                margin-bottom:20px;
+
     }
 
     #co {
@@ -398,12 +406,15 @@ body{
         border-radius: 20px;
         position: absolute;
         margin-top: 86%;
-        margin-left: 10px;
+        margin-left: 20px;
         text-align: center;
         color: #ffffff;
         visibility: hidden;
-         padding-bottom: 20px;
-        padding: 5px;
+          padding-bottom:30px;
+        padding-left: 5px;
+                padding-right: 5px;
+                margin-bottom:20px;
+
     }
 
     #pr {
