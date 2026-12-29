@@ -277,10 +277,10 @@ li::marker {
     }
  
     #intro {
-        width: 98.1%;
+        width: 98%;
         height: auto;
         background-color: rgb(23, 35, 65);
-        padding: 10.5px;
+        padding: 1%;
         position: relative;
     }
 
