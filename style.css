@@ -2,6 +2,11 @@
     margin: 0;
     padding: 0;
 }
+ html,
+    body {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
     body{
         background-color: rgb(23, 35, 65)
     };
@@ -264,6 +269,12 @@ li::marker {
 }
 
 @media(max-width:780px) {
+
+     html,
+    body {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
  
     #intro {
         width: 98.1%;
@@ -348,7 +359,7 @@ li::marker {
         border-radius: 20px;
         position: absolute;
         margin-top: 86%;
-        margin-left: 20px;
+        margin-left: 3%;
         text-align: center;
         color: #ffffff;
         visibility: visible;
@@ -368,7 +379,7 @@ li::marker {
         border-radius: 20px;
         position: absolute;
         margin-top: 86%;
-        margin-left: 20px;
+        margin-left: 3%;
         text-align: center;
         color: #ffffff;
         visibility: hidden;
@@ -387,7 +398,7 @@ li::marker {
         border-radius: 20px;
         position: absolute;
         margin-top: 86%;
-        margin-left: 20px;
+        margin-left: 3%;
         text-align: center;
         color: #ffffff;
         visibility: hidden;
@@ -405,7 +416,7 @@ li::marker {
         border-radius: 20px;
         position: absolute;
         margin-top: 86%;
-        margin-left: 20px;
+        margin-left: 3%;
         text-align: center;
         color: #ffffff;
         visibility: hidden;
