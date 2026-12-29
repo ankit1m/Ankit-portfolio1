@@ -271,7 +271,6 @@ li::marker {
         background-color: rgb(23, 35, 65);
         padding: 10.5px;
         position: relative;
-        margin-bottom:15px;
     }
 
     #port {
@@ -318,7 +317,7 @@ li::marker {
     #e {
         width: 25%;
         height: 25px;
-        margin-left: 36%;
+        margin-left: 34%;
         margin-top: 76%;
         position: absolute;
         color: rgb(252, 109, 7);
@@ -356,7 +355,7 @@ li::marker {
          padding-bottom:25px;
         padding-left: 5px;
                 padding-right: 5px;
-        margin-bottom:20px;
+        margin-bottom:30px;
 
         
     }
@@ -376,7 +375,7 @@ li::marker {
          padding-bottom:25px;
         padding-left: 5px;
                 padding-right: 5px;
-                margin-bottom:20px;
+                margin-bottom:30px;
 
     }
 
@@ -395,7 +394,7 @@ li::marker {
  padding-bottom:25px;
         padding-left: 5px;
                 padding-right: 5px;
-                margin-bottom:20px;
+                margin-bottom:30px;
 
     }
 
@@ -410,10 +409,10 @@ li::marker {
         text-align: center;
         color: #ffffff;
         visibility: hidden;
-          padding-bottom:30px;
+          padding-bottom:25px;
         padding-left: 5px;
                 padding-right: 5px;
-                margin-bottom:20px;
+                margin-bottom:30px;
 
     }
 
