@@ -352,7 +352,7 @@ li::marker {
         border-radius: 20px;
         position: absolute;
         margin-top: 86%;
-        margin-left: 3%;
+        margin-left: 5%;
         text-align: center;
         color: #ffffff;
         visibility: visible;
@@ -372,7 +372,7 @@ li::marker {
         border-radius: 20px;
         position: absolute;
         margin-top: 86%;
-        margin-left: 3%;
+        margin-left: 5%;
         text-align: center;
         color: #ffffff;
         visibility: hidden;
@@ -391,7 +391,7 @@ li::marker {
         border-radius: 20px;
         position: absolute;
         margin-top: 86%;
-        margin-left: 3%;
+        margin-left: 5%;
         text-align: center;
         color: #ffffff;
         visibility: hidden;
@@ -409,7 +409,7 @@ li::marker {
         border-radius: 20px;
         position: absolute;
         margin-top: 86%;
-        margin-left: 3%;
+        margin-left: 5%;
         text-align: center;
         color: #ffffff;
         visibility: hidden;
